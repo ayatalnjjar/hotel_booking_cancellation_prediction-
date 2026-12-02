@@ -1,0 +1,51 @@
+# Hotel Booking Cancellation Prediction
+
+## Project Overview
+This project analyzes hotel booking data using SQL and Google BigQuery ML to predict booking cancellations, estimate hotel prices, and identify customer segments.
+
+## Objectives
+- Predict whether a hotel booking will be canceled.
+- Predict hotel booking prices (ADR).
+- Segment customers into groups using K-Means clustering.
+- Evaluate model performance and identify useful business insights.
+
+## Tools & Technologies
+- Google BigQuery
+- SQL
+- BigQuery ML
+- Logistic Regression
+- Linear Regression
+- K-Means Clustering
+
+## Project Tasks
+
+### 1. Cancellation Prediction
+Built a Logistic Regression model to predict hotel booking cancellations using information available at booking time.
+
+**Test Results:**
+- Accuracy: 74.82%
+- Precision: 99.48%
+- Recall: 32.20%
+- ROC AUC: 0.787
+
+### 2. Hotel Price Prediction
+Built a Linear Regression model to predict hotel prices (ADR).
+
+**Results:**
+- Mean Absolute Error (MAE): €22.29
+- R² Score: 57.6%
+
+### 3. Customer Segmentation
+Applied K-Means clustering to identify four customer segments and support targeted marketing strategies.
+
+- Number of clusters: 4
+- Davies-Bouldin Index: 1.6832
+
+## Key Findings
+- Identified bookings with a high probability of cancellation.
+- Analyzed hotel price variations across different months.
+- Identified four distinct customer segments.
+- Explored the impact of country information on cancellation prediction.
+
+## Conclusion
+This project demonstrates how SQL and BigQuery ML can be used to analyze hotel booking data, build predictive models, and generate insights to support business decisions.
